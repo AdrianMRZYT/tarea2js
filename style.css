@@ -1,0 +1,29 @@
+body {
+    font-family: Roboto Mono, sans-serif;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Click {
+    background-color: #007BFF;
+    color: white;
+}
+
+.Restablecer {
+    display: none;
+    background-color: #FF0000;
+    color: white;
+}
